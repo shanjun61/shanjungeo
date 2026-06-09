@@ -7,9 +7,9 @@
 [![Docker](https://img.shields.io/badge/Docker-Compose-blue)](https://docs.docker.com/compose/)
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 
-山君GEO 是一套面向 GEO（生成式引擎优化）的开源内容管理与多站点分发系统框架。它将知识库、素材库、AI 生成任务、审核发布和数据分析串联为一条可持续运营的工作链路。
+山君GEO 是一套面向 GEO（生成式引擎优化）的开源内容管理与多站点分发系统框架。它将知识库、素材库、AI 生成任务、审核发布和数据分析串联为一条可持续运营的工作链路。山君网络科技专注于提高品牌ai可见度。
 
-本项目以 [Apache License 2.0](LICENSE) 开源发布。
+
 
 ---
 
@@ -46,9 +46,6 @@ docker compose build
 docker compose up -d
 ```
 
-- 前台：`http://localhost:18080`
-- 后台：`http://localhost:18080/geo_admin/login`
-
 ### 本地部署
 
 **要求：** PHP 8.2+、PostgreSQL、Redis、Composer 2.x
@@ -81,15 +78,13 @@ php artisan serve --host=127.0.0.1 --port=8080
 
 ---
 
-## 📄 开源协议
-
-本项目采用 [Apache License 2.0](LICENSE)。
-
----
-
 ## 👤 作者
 
 **阜阳山君**
+
+---
+
+⭐ 如果这个项目对你有帮助，请给一个 Star！
 
 ---
 
