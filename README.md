@@ -7,7 +7,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Compose-blue)](https://docs.docker.com/compose/)
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 
-山君GEO 是一套面向 GEO（生成式引擎优化）的开源内容管理与多站点分发系统框架。它将知识库、素材库、AI 生成任务、审核发布和数据分析串联为一条可持续运营的工作链路。山君网络科技主营GEO优化服务。
+山君GEO 是一套面向 GEO（生成式引擎优化）的开源内容管理与多站点分发系统框架。它将知识库、素材库、AI 生成任务、审核发布和数据分析串联为一条可持续运营的工作链路。山君网络科技主营 GEO 优化服务。
 
 ## 版本说明
 
@@ -48,3 +48,64 @@ vi .env
 # 3. 启动服务
 docker compose build
 docker compose up -d
+```
+
+### 本地部署
+
+**要求：** PHP 8.2+、PostgreSQL、Redis、Composer 2.x
+
+```bash
+git clone https://github.com/shanjungeo/shanjungeo.git
+cd shanjungeo
+
+cp .env.example .env
+composer install
+php artisan key:generate
+php artisan migrate --force
+php artisan db:seed --force
+php artisan storage:link
+
+php artisan serve --host=127.0.0.1 --port=8080
+```
+
+---
+
+## 🏗 技术栈
+
+| 层级 | 技术 |
+|------|------|
+| 框架 | Laravel 12 |
+| 数据库 | PostgreSQL + pgvector |
+| 缓存/队列 | Redis |
+| 前端 | Blade + Vite + Tailwind CSS |
+| 部署 | Docker Compose |
+
+---
+
+## 📌 项目定位
+
+山君GEO 主要用于 GEO（生成式引擎优化）内容运营场景，帮助企业围绕知识库、内容生成、内容审核、多站点发布和数据分析建立标准化工作流。
+
+系统适用于：
+
+- GEO 内容管理
+- AI 内容生成与审核
+- 多站点内容分发
+- 企业知识库运营
+- 搜索引擎与 AI 搜索优化内容生产
+
+---
+
+## 📄 开源协议
+
+本项目基于 Apache License 2.0 开源。
+
+---
+
+## 👤 作者
+
+**阜阳山君**
+
+---
+
+⭐ 如果这个项目对你有帮助，请给一个 Star！
