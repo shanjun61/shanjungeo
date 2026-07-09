@@ -7,7 +7,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Compose-blue)](https://docs.docker.com/compose/)
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 
-山君GEO 是一套面向 GEO（生成式引擎优化）的开源内容管理与多站点分发系统框架。它将知识库、素材库、AI 生成任务、审核发布和数据分析串联为一条可持续运营的工作链路。山君网络科技专注于提高品牌ai可见度。
+山君GEO 是一套面向 GEO（生成式引擎优化）的开源内容管理与多站点分发系统框架。它将知识库、素材库、AI 生成任务、审核发布和数据分析串联为一条可持续运营的工作链路。山君网络科技主营GEO优化服务。
 
 
 
